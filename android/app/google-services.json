@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989652579012",
+    "project_id": "studentdirectory-acf35",
+    "storage_bucket": "studentdirectory-acf35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989652579012:android:5d3b16960834ad90fbcf91",
+        "android_client_info": {
+          "package_name": "com.example.student_directory_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD00ZRUtYymk8JO_lY1k0CFQGi2IjNo1dU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
